@@ -44,8 +44,6 @@ The dataset is preprocessed using Keras’ `ImageDataGenerator` for normalizatio
 ## 📊 Results
 | Metric | Result |
 |--------|---------|
-| Training Accuracy | ~XX% |
-| Validation Accuracy | ~XX% |
 | RMSE | 14.86 |
 | Model Type | Binary Image Classifier |
 
@@ -93,34 +91,7 @@ SmartVision-Image-Classifier/
    jupyter notebook Image_Classification_Project.ipynb
    ```
 
----
-
-## 📦 Requirements
-```txt
-tensorflow
-numpy
-pandas
-matplotlib
-seaborn
-scikit-learn
-```
-
----
-
-## 🚧 Future Improvements
-- Add **Transfer Learning** (ResNet, VGG16, MobileNet)
-- Hyperparameter tuning for better accuracy
-- Model deployment using **Streamlit** or **Flask**
-- Add support for **multi-class classification**
-
----
 
 ## 👨‍💻 Author
 **Pranay Soni**  
-📧 [your-email@example.com](mailto:your-email@example.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/yourprofile)  
-🌐 [GitHub](https://github.com/yourusername)
 
----
-
-⭐ **If you like this project, please give it a star!**
